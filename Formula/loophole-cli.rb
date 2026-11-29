@@ -1,26 +1,26 @@
 class LoopholeCli < Formula
   desc "AI coding agent for the terminal"
   homepage "https://github.com/loophole-ai/cli"
-  version "1.2.2"
+  version "1.2.3"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://registry.npmjs.org/@loophole-ai/cli-darwin-arm64/-/cli-darwin-arm64-1.2.2.tgz"
-      sha256 "bf0780417b6a0377ccbd4eeae4c259f569f9214c12d406f63e1412243e1884a4"
+      url "https://registry.npmjs.org/@loophole-ai/cli-darwin-arm64/-/cli-darwin-arm64-1.2.3.tgz"
+      sha256 "d57279ef2493dea8fe668f8caa1c61a478065ff5cf9e43b34a04783fbc03b496"
     else
-      url "https://registry.npmjs.org/@loophole-ai/cli-darwin-x64-baseline/-/cli-darwin-x64-baseline-1.2.2.tgz"
-      sha256 "40e421140dce65746c54f092b1c4d83ad12947e5f990228e8017ff83997609a6"
+      url "https://registry.npmjs.org/@loophole-ai/cli-darwin-x64-baseline/-/cli-darwin-x64-baseline-1.2.3.tgz"
+      sha256 "19e8ce779920c66e9613a1ac67679427d7def647c414c4feb481a013b235c45c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://registry.npmjs.org/@loophole-ai/cli-linux-arm64/-/cli-linux-arm64-1.2.2.tgz"
-      sha256 "ad570ae723cd7c983ac17e26086be9ab2c825e7d2cb16d4294140a682b887811"
+      url "https://registry.npmjs.org/@loophole-ai/cli-linux-arm64/-/cli-linux-arm64-1.2.3.tgz"
+      sha256 "57f75c91d30a7cddd13a2edfbbe61f05802674257eba4c052705981e9400c5f4"
     else
-      url "https://registry.npmjs.org/@loophole-ai/cli-linux-x64-baseline/-/cli-linux-x64-baseline-1.2.2.tgz"
-      sha256 "8d64faf8fdfeb6fffb2f12bc6357e3f7df980f9894a8ee0ff5d2fd46a677b7b2"
+      url "https://registry.npmjs.org/@loophole-ai/cli-linux-x64-baseline/-/cli-linux-x64-baseline-1.2.3.tgz"
+      sha256 "e9baba4a4fc545f6b752eddcd5ff1466bff58de3513f8766eade80534bdd0e8c"
     end
   end
 
